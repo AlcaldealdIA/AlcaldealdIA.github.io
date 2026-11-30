@@ -40,5 +40,11 @@
   "slug": "laconvencion",
   "automatico": true,
   "anio": 2026
+ },
+ "cieneguilla": {
+  "nombre": "Municipalidad Distrital de Cieneguilla",
+  "slug": "cieneguilla",
+  "automatico": true,
+  "anio": 2026
  }
 }
