@@ -46,5 +46,11 @@
   "slug": "cieneguilla",
   "automatico": true,
   "anio": 2026
+ },
+ "sansebastian": {
+  "nombre": "Municipalidad Distrital de San Sebastián",
+  "slug": "sansebastian",
+  "automatico": true,
+  "anio": 2026
  }
 }
