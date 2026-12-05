@@ -28,6 +28,12 @@
    "ico": "control"
   },
   {
+   "k": "cartera",
+   "t": "Inversiones",
+   "ruta": "cartera/",
+   "ico": "obras"
+  },
+  {
    "k": "presupuesto",
    "t": "Presupuesto",
    "ruta": "#presupuesto",
