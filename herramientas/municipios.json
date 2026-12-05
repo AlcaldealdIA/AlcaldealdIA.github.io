@@ -52,5 +52,11 @@
   "slug": "sansebastian",
   "automatico": true,
   "anio": 2026
+ },
+ "unionashaninka": {
+  "nombre": "Municipalidad Distrital de Unión Asháninka",
+  "slug": "unionashaninka",
+  "automatico": true,
+  "anio": 2026
  }
 }
