@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "corte": "2026-12-05",
+  "indicador": "Devengado total",
+  "antes": 88607469.87,
+  "despues": 88607263.87,
+  "motivo": "El devengado acumulado bajó respecto del corte anterior (anulaciones o rebajas)",
+  "registrado": "2026-12-06T15:21:09+00:00"
+ }
+]
