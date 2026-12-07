@@ -58,5 +58,11 @@
   "slug": "unionashaninka",
   "automatico": true,
   "anio": 2026
+ },
+ "ica": {
+  "nombre": "Municipalidad Provincial de Ica",
+  "slug": "ica",
+  "automatico": true,
+  "anio": 2026
  }
 }
