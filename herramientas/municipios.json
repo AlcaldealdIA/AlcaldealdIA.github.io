@@ -64,5 +64,23 @@
   "slug": "ica",
   "automatico": true,
   "anio": 2026
+ },
+ "megantoni": {
+  "nombre": "Municipalidad Distrital de Megantoni",
+  "slug": "megantoni",
+  "automatico": true,
+  "anio": 2026
+ },
+ "bambamarca": {
+  "nombre": "Municipalidad Provincial de Hualgayoc - Bambamarca",
+  "slug": "bambamarca",
+  "automatico": true,
+  "anio": 2026
+ },
+ "poroy": {
+  "nombre": "Municipalidad Distrital de Poroy",
+  "slug": "poroy",
+  "automatico": true,
+  "anio": 2026
  }
 }
