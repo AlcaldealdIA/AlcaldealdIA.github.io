@@ -82,5 +82,11 @@
   "slug": "poroy",
   "automatico": true,
   "anio": 2026
+ },
+ "huancaraylla": {
+  "nombre": "Municipalidad Distrital de Huancaraylla",
+  "slug": "huancaraylla",
+  "automatico": true,
+  "anio": 2026
  }
 }
