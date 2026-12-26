@@ -14,5 +14,13 @@
   "despues": 92094109.98,
   "motivo": "El devengado acumulado bajó respecto del corte anterior (anulaciones o rebajas)",
   "registrado": "2026-12-20T17:37:23+00:00"
+ },
+ {
+  "corte": "2026-12-25",
+  "indicador": "Devengado total",
+  "antes": 97469180.38000001,
+  "despues": 97467910.33000001,
+  "motivo": "El devengado acumulado bajó respecto del corte anterior (anulaciones o rebajas)",
+  "registrado": "2026-12-26T17:58:07+00:00"
  }
 ]

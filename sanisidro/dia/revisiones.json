@@ -6,5 +6,13 @@
   "despues": 275510147.53,
   "motivo": "El devengado acumulado bajó respecto del corte anterior (anulaciones o rebajas)",
   "registrado": "2026-12-20T17:36:04+00:00"
+ },
+ {
+  "corte": "2026-12-25",
+  "indicador": "Devengado total",
+  "antes": 283060315.38,
+  "despues": 283056976.87,
+  "motivo": "El devengado acumulado bajó respecto del corte anterior (anulaciones o rebajas)",
+  "registrado": "2026-12-26T17:56:17+00:00"
  }
 ]
