@@ -51,7 +51,10 @@ def main():
     a = sys.argv[1:]
     est = json.load(open(EST, encoding="utf-8")) if os.path.isfile(EST) else {}
     if "--guardar" in a:
-        est.update(gasto_publicado=a[a.index("--guardar") + 1], actualizado=dt.datetime.now(LIMA).isoformat(timespec="minutes"))
+        i = a.index("--guardar")
+        est.update(gasto_publicado=a[i + 1], actualizado=dt.datetime.now(LIMA).isoformat(timespec="minutes"))
+        if len(a) > i + 2 and a[i + 2]:
+            est["nucleo"] = a[i + 2]          # versión del núcleo que produjo lo publicado
         json.dump(est, open(EST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return
     pedidas = [x for x in a if not x.startswith("--") and x.strip()]
