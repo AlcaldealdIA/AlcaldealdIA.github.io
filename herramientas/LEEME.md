@@ -39,3 +39,5 @@ La tarea necesita leer el núcleo privado `AlcaldealdIA/kronos-nucleo`. Se le da
   verificar si hay datos más recientes», no como «sin novedades».
 - El reloj de la página lee el estado real de la tarea en GitHub: dice «Consultando al MEF» solo cuando hay una corrida en
   curso.
+
+- **Aviso de portadas en espera.** Cuando una portada no se publica (por lo común, porque cambió la redacción de sus lecturas y falta aprobarlas), `avisar_lecturas.py` abre un aviso con la etiqueta `lecturas-pendientes` y GitHub lo manda por correo a la cuenta. Solo vuelve a escribir si entra otra municipalidad, y se cierra solo. `python herramientas/avisar_lecturas.py --mostrar` dice qué avisaría, sin crear nada.

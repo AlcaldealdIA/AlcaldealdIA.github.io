@@ -210,3 +210,25 @@ jobs:
           else
             echo "Sin problemas."
           fi
+
+  # Aviso de portadas en espera (30/12/2026): cuando cambia la redacción de una lectura, la portada no se publica hasta que se
+  # apruebe, y antes solo quedaba una advertencia en la corrida. Mantiene un aviso (issue) aparte del de fallas y GitHub lo manda
+  # por correo; no se repite mientras la lista sea la misma y se cierra solo. Solo en main y solo si hubo actualización.
+  avisar_lecturas:
+    needs: [vigilar, actualizar]
+    if: always() && github.ref_name == 'main' && needs.actualizar.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0
+        with:
+          ref: main                        # lo recién publicado, no el commit con que empezó la corrida
+          persist-credentials: false
+      - name: Avisar si alguna portada quedó en espera (y cerrar el aviso cuando se publica)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 herramientas/avisar_lecturas.py
