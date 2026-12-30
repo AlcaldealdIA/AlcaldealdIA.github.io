@@ -10,6 +10,7 @@
  "elegir": "Elige la municipalidad",
  "portada": "Municipalidades",
  "quien": "cada municipalidad",
+ "politica_contenido": true,
  "colores": {
   "navy": "#13294b",
   "navy2": "#0b1c36",
